@@ -1,0 +1,828 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zineddine — زين الدين للوجبات السريعة الراقية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="98b1929a01b13026===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'terracotta': '#D97757',
+        'champagne': '#E8C589',
+        'light-primary': '#99462A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D97757',
+        'light-on-primary-container': '#541400',
+        'light-secondary': '#745A29',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDB9D',
+        'light-on-secondary-container': '#795E2C',
+        'light-tertiary': '#006B5F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#09A493',
+        'light-on-tertiary-container': '#00312B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F6',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F6',
+        'light-surface-dim': '#DCD9D7',
+        'light-surface-bright': '#FCF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F1',
+        'light-surface-container': '#F0EDEB',
+        'light-surface-container-high': '#EBE8E5',
+        'light-surface-container-highest': '#E5E2E0',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#F8DDD5',
+        'light-on-surface-variant': '#55433D',
+        'light-outline': '#88726C',
+        'light-outline-variant': '#DBC1B9',
+        'light-inverse-surface': '#31302F',
+        'light-inverse-on-surface': '#F3F0EE',
+        'light-inverse-primary': '#FFB59E',
+        'dark-primary': '#FFB59E',
+        'dark-on-primary': '#5C1902',
+        'dark-primary-container': '#D97757',
+        'dark-on-primary-container': '#541400',
+        'dark-secondary': '#E4C286',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#5D4515',
+        'dark-on-secondary-container': '#D5B479',
+        'dark-tertiary': '#5EDAC7',
+        'dark-on-tertiary': '#003731',
+        'dark-tertiary-container': '#09A493',
+        'dark-on-tertiary-container': '#00312B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131312',
+        'dark-on-background': '#E5E2E0',
+        'dark-surface': '#131312',
+        'dark-surface-dim': '#131312',
+        'dark-surface-bright': '#3A3938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A29',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#E5E2E0',
+        'dark-surface-variant': '#55433D',
+        'dark-on-surface-variant': '#DBC1B9',
+        'dark-outline': '#A38C85',
+        'dark-outline-variant': '#55433D',
+        'dark-inverse-surface': '#E5E2E0',
+        'dark-inverse-on-surface': '#31302F',
+        'dark-inverse-primary': '#99462A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Readex Pro"', 'sans-serif'],
+        'headline': ['"Readex Pro"', 'sans-serif'],
+        'title': ['"Readex Pro"', 'sans-serif'],
+        'body': ['"Readex Pro"', 'sans-serif'],
+        'label': ['"Readex Pro"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '320ms',
+        'card-tilt': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-tilt': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-tilt': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* 3D Perspective & Claude Code Kinetic Motion */
+    .perspective-stage {
+      perspective: 1200px;
+    }
+    .card-3d {
+      transform-style: preserve-3d;
+      transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 220ms ease-out;
+      will-change: transform;
+    }
+    .card-3d-layer-mid {
+      transform: translateZ(20px);
+    }
+    .card-3d-layer-top {
+      transform: translateZ(38px);
+    }
+    .hero-float {
+      animation: heroFloat 6s ease-in-out infinite;
+    }
+    @keyframes heroFloat {
+      0%, 100% { transform: translateY(0px) rotateX(1deg) rotateY(-2deg); }
+      50% { transform: translateY(-10px) rotateX(-1deg) rotateY(2deg); }
+    }
+    .cursor-blink {
+      animation: cursorBlink 1.05s steps(2, start) infinite;
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .dish-enter {
+      animation: dishEnter 320ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    @keyframes dishEnter {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-float, .cursor-blink, .dish-enter { animation: none !important; }
+      .card-3d { transition: none !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="min-h-screen flex flex-col bg-dark-surface">
+
+    <!-- Top Architectural Navigation -->
+    <header class="sticky top-0 z-40 border-b border-dark-outline-variant bg-dark-surface-container-lowest/95 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="#top" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded">
+          <div class="w-10 h-10 rounded bg-dark-primary text-dark-on-primary flex items-center justify-center shadow-lg">
+            <span class="font-mono text-mono-md font-bold">ZN</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-dark-on-surface leading-tight" data-design-text-token="title-md">زين الدين</span>
+            <span class="font-mono text-mono-sm text-dark-secondary tracking-wider" dir="ltr" data-design-text-token="mono-sm">ZINEDDINE</span>
+          </div>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav aria-label="التنقل الرئيسي" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#experience" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">التجربة</a>
+          <a href="#menu" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">القائمة التفاعلية</a>
+          <a href="#reserve" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">حجز طاولة</a>
+        </nav>
+
+        <!-- Live Kitchen Telemetry + Primary CTA -->
+        <div class="flex items-center gap-gutter-md">
+          <div class="hidden lg:flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-dark-tertiary" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="mono-sm">KITCHEN LIVE · 08 MIN</span>
+          </div>
+          <a href="#reserve" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg shadow-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+            <span data-design-text-token="label-lg">احجز طاولتك</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero 3D Stage -->
+      <section id="experience" class="relative overflow-hidden border-b border-dark-outline-variant bg-dark-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-12 lg:py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Right Column: Editorial Copy & Claude Code Command Prompt -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <!-- Claude Code-inspired Live Terminal Prompt -->
+              <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded bg-dark-surface-container-low border border-dark-outline-variant self-start max-w-full overflow-hidden">
+                <span class="font-mono text-mono-sm text-dark-primary" dir="ltr" data-design-text-token="mono-sm">&gt;</span>
+                <code id="hero-command-text" class="font-mono text-mono-sm text-dark-secondary truncate" dir="ltr" data-design-text-token="mono-sm">zineddine.craft(&#34;Wagyu Smash&#34;, { oakSmoke: true })</code>
+                <span class="w-2 h-4 bg-dark-primary cursor-blink" aria-hidden="true"></span>
+              </div>
+
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+                وجبات سريعة بمستوى المطاعم الفاخرة
+              </h1>
+
+              <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                نعيد صياغة مفهوم البرغر والمقرمشات الحرفية باستخدام لحم الواغيو الياباني، خبز البريوش المخمر، وصلصات الكمأة المحضرة لحظياً في مطبخنا المفتوح.
+              </p>
+
+              <!-- Primary & Secondary Actions -->
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <a href="#menu" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg shadow-xl transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
+                  <span data-design-text-token="label-lg">استكشف القائمة التفاعلية</span>
+                </a>
+
+                <a href="#reserve" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+                  <span data-design-text-token="label-lg">حجز طاولة فورية</span>
+                </a>
+              </div>
+
+              <!-- Key Telemetry Metrics -->
+              <div class="grid grid-cols-3 gap-gutter-md pt-gutter-lg border-t border-dark-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-headline-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="headline-md">08 MIN</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">متوسط التحضير</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-headline-md text-dark-on-surface tabular-nums" dir="ltr" data-design-text-token="headline-md">A5 WAGYU</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">لحم معتق طازج</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-headline-md text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="headline-md">4.9 / 5</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">تقييم الضيوف</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Left Column: Interactive 3D Floating Hero Showcase -->
+            <div class="lg:col-span-6 perspective-stage">
+              <div id="hero-3d-card" class="card-3d hero-float relative rounded-xl bg-dark-surface-container border border-dark-outline-variant p-gutter-lg shadow-2xl">
+                <div class="relative rounded-lg overflow-hidden bg-dark-surface-container-lowest border border-dark-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUsTDzkPEAGN9ymYAwWhyadKts-i2hNobX02bMooXBoaq2MewHZflpa31miD4KU-k4Ylj7V9BQdJLup5YA1GSEMYgpF1qydZzBs3yXQbFTMShPFpsgU5y3GZC578z2Pu5VD0JAJcCfY8g6vip_2v2dYwSjnhTkQdyrIx4pjT9eec83i2vm38v_exGQ5BeajB-YmgFYLPTjTo5NfAtQNhEoGwKm6MqnWsJ1pVUaEaBpJo_NBvgIgfn58-10ZA" alt="برغر واغيو سماش مزدوج مع جبن كومتي المعتق وصلصة الكمأة" class="w-full h-80 lg:h-96 object-cover" data-stitch-original-src="fbc4e7d7ba8e6dfb===../../images/hero_wagyu_burger.jpg">
+                </div>
+
+                <!-- 3D Elevated Floating Telemetry Cards -->
+                <div class="card-3d-layer-mid mt-gutter-md flex items-center justify-between gap-gutter-md p-gutter-md rounded-md bg-dark-surface-container-high border border-dark-outline-variant">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">SIGNATURE · ZN-00</span>
+                    <span class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">دبل واغيو ترافل سماش</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-md">
+                    <span class="font-mono text-title-lg text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="title-lg">92 SAR</span>
+                    <button type="button" onclick="addToCart(&#39;ZN-00&#39;, &#39;دبل واغيو ترافل سماش&#39;, 92)" class="inline-flex items-center justify-center w-10 h-10 rounded bg-dark-primary text-dark-on-primary shadow-md transition-transform duration-state-change hover:scale-105" aria-label="أضف دبل واغيو ترافل سماش للطلب">
+                      <span class="material-symbols-outlined text-title-md">add</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Command Bar & 3D Bento Menu -->
+      <section id="menu" class="py-section bg-dark-surface-container-lowest border-b border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+
+          <!-- Section Header + Command Search -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">01 // INTERACTIVE MENU</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
+                القائمة التفاعلية المختارة
+              </h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                مرّر المؤشر لاستعراض العمق ثلاثي الأبعاد لكل طبق، أو استخدم شريط الأوامر للبحث والتخصيص الفوري.
+              </p>
+            </div>
+
+            <!-- Command-Bar Search Input -->
+            <div class="w-full lg:w-96">
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span class="sr-only" data-design-text-token="label-sm">بحث في القائمة</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute right-3 text-dark-secondary text-title-md">terminal</span>
+                  <input id="menu-search" type="search" placeholder="ابحث بالأمر: واغيو، كمأة، دجاج..." class="w-full pr-10 pl-gutter-md py-3 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder-dark-outline font-body text-body-md focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div role="tablist" aria-label="تصنيفات القائمة" class="inline-flex flex-wrap items-center gap-gutter-sm p-1.5 rounded-full bg-dark-surface-container border border-dark-outline-variant">
+              <button type="button" role="tab" aria-selected="true" data-category="all" class="menu-tab px-gutter-lg py-2 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">الكل</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-category="burgers" class="menu-tab px-gutter-lg py-2 rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">برغر الواغيو</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-category="chicken" class="menu-tab px-gutter-lg py-2 rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">دجاج كريسبي</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-category="sides" class="menu-tab px-gutter-lg py-2 rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">مقبلات الكمأة</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-category="drinks" class="menu-tab px-gutter-lg py-2 rounded-full text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">مشروبات مميزة</span>
+              </button>
+            </div>
+
+            <!-- Live Add-On Toggle -->
+            <div class="flex items-center gap-gutter-sm">
+              <button id="truffle-boost-btn" type="button" aria-pressed="false" onclick="toggleTruffleBoost()" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">auto_awesome</span>
+                <span data-design-text-token="label-lg">إضافة كمأة سوداء (+18 SAR)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3D Bento Dish Grid -->
+          <div id="dish-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch perspective-stage">
+
+            <!-- Dish 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="burgers" data-name="واغيو سماش كلاسيك" class="dish-card card-3d h-full bg-dark-surface-container rounded-md border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative rounded overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCT7D1-O6lB9qgNKxJC6B8wmVCQUH0xqzMuKtqrmHYeXMOBEXZXPQScKqtE41dtGjCkB1adue6A6YBNU5sc252MoN7Rj1cJ8F4CqNK9_G41nYKouXgSPz_TPrLc-LrRsKzGkrv7THsSJJGzR4barf5HIfIyknVvqDqzGDFFr_BPyIk652HfErHc-3mkuaN1ug1CKXuMSQ-2ExhNONN-c9wNF2ecirEvhz-HUywDQOLr7AVju-Ae3nMldhFiJB1n" alt="واغيو سماش كلاسيك" class="w-full h-52 object-cover" data-stitch-original-src="74e8678f7bde67d3===../../images/dish_truffle_burger.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm card-3d-layer-mid">
+                  <div>
+                    <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">ZN-01</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">واغيو سماش كلاسيك</h3>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="mono-md">85 SAR</span>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  شريحتا واغيو مشويتان على الصاج مع جبن كومتي المعتق وصلصة الفلفل المدخن.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant card-3d-layer-top">
+                <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="mono-sm">PREP 07 MIN</span>
+                <button type="button" onclick="addToCart(&#39;ZN-01&#39;, &#39;واغيو سماش كلاسيك&#39;, 85)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">أضف للطلب</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="chicken" data-name="كريسبي الزعفران والعسل" class="dish-card card-3d h-full bg-dark-surface-container rounded-md border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative rounded overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZeHsGFswteaoz2PopnTc01HfrbNmjdVSoRIUw7LvD6ClkWkLI78Ev8hSsIxSaxcPWKhTPh5WjP_QsD3rdsvV-EZ5w01WLjt-LIjkvoQGyg47z-DpgZJh1wlEoJGPWl4zncvK0BONx-PRaa2V1fZ8Jxv6olwSD2fhfj26gyoIMOueVbUzUpcMglGCHbR-ebilC1zj4dYuW-BI5Z_S16K9htTGU8E-Zt6B0kf7BETHQgD5onrQ6XGi1n7D8XthK" alt="كريسبي الزعفران والعسل" class="w-full h-52 object-cover" data-stitch-original-src="fc8f460f96144cfc===../../images/dish_crispy_chicken.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm card-3d-layer-mid">
+                  <div>
+                    <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">ZN-02</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">كريسبي الزعفران والعسل</h3>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="mono-md">68 SAR</span>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  صدر دجاج مقرمش متبل باللبن والزعفران مع جليز العسل الحار وسلطة الملفوف.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant card-3d-layer-top">
+                <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="mono-sm">PREP 08 MIN</span>
+                <button type="button" onclick="addToCart(&#39;ZN-02&#39;, &#39;كريسبي الزعفران والعسل&#39;, 68)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">أضف للطلب</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="sides" data-name="ترافل فرايز المقرمشة" class="dish-card card-3d h-full bg-dark-surface-container rounded-md border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative rounded overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgfZz__6KTU1glbEAUpw73uEVhoaesxRQ6MJxxxtAeniEQHBWZpxAp0Cmbmrc6r_9whSQdf4tFUx-RbcATjB9OwJWT55jVg7tsB3hgWLAJU-rGTNkJfHVe4H7637GOxjBjLIU8gmfEgZj75oSloTDi-qMcG70Ljb8TCJlp-urhLgyZIQ1YsN5wP0HiGzISymeH1kWjzgzoUCVuk9JxkNi5rRTocXuquyo9zegro9PDDqQDlXzvrFsWBhsozW0" alt="ترافل فرايز المقرمشة" class="w-full h-52 object-cover" data-stitch-original-src="e392c09ed234f9b9===../../images/dish_truffle_fries.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm card-3d-layer-mid">
+                  <div>
+                    <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">ZN-03</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">ترافل فرايز المقرمشة</h3>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="mono-md">42 SAR</span>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  بطاطس مقلية ثلاثية الطهي مع مبشور الكمأة السوداء وجبن البارميزان المعتق.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant card-3d-layer-top">
+                <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="mono-sm">PREP 05 MIN</span>
+                <button type="button" onclick="addToCart(&#39;ZN-03&#39;, &#39;ترافل فرايز المقرمشة&#39;, 42)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">أضف للطلب</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="burgers" data-name="زين الدين بلاك أنغوس" class="dish-card card-3d h-full bg-dark-surface-container rounded-md border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative rounded overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUsTDzkPEAGN9ymYAwWhyadKts-i2hNobX02bMooXBoaq2MewHZflpa31miD4KU-k4Ylj7V9BQdJLup5YA1GSEMYgpF1qydZzBs3yXQbFTMShPFpsgU5y3GZC578z2Pu5VD0JAJcCfY8g6vip_2v2dYwSjnhTkQdyrIx4pjT9eec83i2vm38v_exGQ5BeajB-YmgFYLPTjTo5NfAtQNhEoGwKm6MqnWsJ1pVUaEaBpJo_NBvgIgfn58-10ZA" alt="زين الدين بلاك أنغوس" class="w-full h-52 object-cover" data-stitch-original-src="fbc4e7d7ba8e6dfb===../../images/hero_wagyu_burger.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm card-3d-layer-mid">
+                  <div>
+                    <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">ZN-04</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">زين الدين بلاك أنغوس</h3>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="mono-md">96 SAR</span>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  لحم أنغوس معتق 28 يوماً مع البصل المكرمل، جبن الغرويير، وخبز البريوش المحمص.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant card-3d-layer-top">
+                <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="mono-sm">PREP 09 MIN</span>
+                <button type="button" onclick="addToCart(&#39;ZN-04&#39;, &#39;زين الدين بلاك أنغوس&#39;, 96)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">أضف للطلب</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 5 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="drinks" data-name="موكتيل الكركديه المدخن" class="dish-card card-3d h-full bg-dark-surface-container rounded-md border border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative rounded overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqJEoKafnbGM5iBOvrtvUlDKA965-CEtMoyKf6sp6faUbikcZy9gQHtA7OmW2QTECsRWqxMdYgQV9oVxdBl1Ua1nzT36cmdUqtPVOSvnNSfAKQFT9mBe3TXEj84a5n6DHdXdv5mXYJp60J2MkqLEB7NXob8hk8bEW4CVcLm3CbMIqK8y9BPX5lNtb6ibdgRfuS4lIPPFCi5UqoIw5UNTXsHF6wa5DfWui7W1bLSgeo3iYAhwwscNdQoa50cgCnRw" alt="موكتيل الكركديه المدخن" class="w-full h-52 object-cover" data-stitch-original-src="06ac3466140dda32===../../images/dish_signature_drink.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm card-3d-layer-mid">
+                  <div>
+                    <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">ZN-05</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">موكتيل الكركديه المدخن</h3>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="mono-md">34 SAR</span>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  مزيج الكركديه البارد والبرتقال الأحمر مع رذاذ الدخان العطري والثلج الكريستالي.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant card-3d-layer-top">
+                <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="mono-sm">PREP 03 MIN</span>
+                <button type="button" onclick="addToCart(&#39;ZN-05&#39;, &#39;موكتيل الكركديه المدخن&#39;, 34)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">أضف للطلب</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Dish 6: Chef Tasting Combo -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="burgers" data-name="بوكس تجربة الشيف" class="dish-card card-3d h-full bg-dark-surface-container rounded-md border border-dark-secondary p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative rounded overflow-hidden bg-dark-surface-container-low border border-dark-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgfZz__6KTU1glbEAUpw73uEVhoaesxRQ6MJxxxtAeniEQHBWZpxAp0Cmbmrc6r_9whSQdf4tFUx-RbcATjB9OwJWT55jVg7tsB3hgWLAJU-rGTNkJfHVe4H7637GOxjBjLIU8gmfEgZj75oSloTDi-qMcG70Ljb8TCJlp-urhLgyZIQ1YsN5wP0HiGzISymeH1kWjzgzoUCVuk9JxkNi5rRTocXuquyo9zegro9PDDqQDlXzvrFsWBhsozW0" alt="بوكس تجربة الشيف" class="w-full h-52 object-cover" data-stitch-original-src="e392c09ed234f9b9===../../images/dish_truffle_fries.jpg">
+                </div>
+                <header class="flex items-start justify-between gap-gutter-sm card-3d-layer-mid">
+                  <div>
+                    <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">ZN-06 · SET</span>
+                    <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">بوكس تجربة الشيف</h3>
+                  </div>
+                  <span class="font-mono text-mono-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="mono-md">145 SAR</span>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                  برغر واغيو سماش + ترافل فرايز + موكتيل الكركديه بتغليف حراري فاخر.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between pt-gutter-md border-t border-dark-outline-variant card-3d-layer-top">
+                <span class="font-mono text-mono-sm text-dark-tertiary tabular-nums" dir="ltr" data-design-text-token="mono-sm">PREP 10 MIN</span>
+                <button type="button" onclick="addToCart(&#39;ZN-06&#39;, &#39;بوكس تجربة الشيف&#39;, 145)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">أضف للطلب</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+
+          <!-- Interactive Live Order Summary Bar -->
+          <div id="order-tray" class="rounded-md bg-dark-surface-container-high border border-dark-outline-variant p-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-dark-surface-container flex items-center justify-center border border-dark-outline-variant">
+                <span class="material-symbols-outlined text-dark-secondary text-title-md">shopping_bag</span>
+              </div>
+              <div class="flex flex-col">
+                <span id="tray-summary" class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">سلة الطلب الفوري: 0 أطباق</span>
+                <span id="tray-items-list" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">اختر أي طبق من القائمة لإضافته وتجهيزه خلال دقائق</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span id="tray-total" class="font-mono text-headline-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="headline-md">0 SAR</span>
+              <button type="button" onclick="clearCart()" class="px-gutter-md py-2.5 rounded bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-lg hover:text-dark-on-surface transition-colors">
+                <span data-design-text-token="label-lg">إفراغ</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Table Reservation 2-Step Experience -->
+      <section id="reserve" class="py-section bg-dark-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+            <!-- Atmospheric Dining Space Showcase -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <span class="font-mono text-mono-sm text-dark-secondary" dir="ltr" data-design-text-token="mono-sm">02 // TABLE RESERVATION</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+                احجز مقعدك أمام المطبخ المفتوح
+              </h2>
+              <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                استمتع بأجواء زين الدين المسائية مع إضاءة معمارية دافئة وخدمة طاولات سريعة دون انتظار.
+              </p>
+
+              <div class="rounded-lg overflow-hidden border border-dark-outline-variant bg-dark-surface-container shadow-2xl">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrADMq4OBH94_Qru4P_TJk-prjQItFjHoHDn3sVdrpuMEzgCNt2cOqvwTPd5L45f8Kay03xTKALxTkyR13L2ViUUg79JCquW5kvW8ZG2Zso9WIzcYQnRuuPltxyQfQDE8ZN8fQSYYJHYYc6nzAdIttAIG-9qrAzTDXFwx-IaEUsjEr1piX7IOvbT40PS7hmLR8ekZGkoAzzQrx0Mdl5uS2dvGe7Z9icaPDai3qbN0DL0hBhp_KVf6D9blhM" alt="التصميم الداخلي المعاصر لمطعم زين الدين في المساء" class="w-full h-72 object-cover" data-stitch-original-src="472649c733e1b3da===../../images/interior_dining.jpg">
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+                <div class="p-gutter-md rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">الموقع</span>
+                  <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">الرياض · طريق التحلية</span>
+                </div>
+                <div class="p-gutter-md rounded-md bg-dark-surface-container-low border border-dark-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">ساعات العمل</span>
+                  <span class="font-mono text-mono-md text-dark-secondary tabular-nums" dir="ltr" data-design-text-token="mono-md">12:00 – 02:00</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive 2-Step Reservation Card -->
+            <div class="lg:col-span-6">
+              <div class="rounded-xl bg-dark-surface-container border border-dark-outline-variant p-gutter-xl shadow-2xl flex flex-col gap-gutter-lg">
+                <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+                  <h3 class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">تأكيد حجز الطاولة</h3>
+                  <span class="font-mono text-mono-sm text-dark-tertiary" dir="ltr" data-design-text-token="mono-sm">INSTANT SLOT</span>
+                </div>
+
+                <!-- Step 1: Guests, Time & Zone -->
+                <div id="booking-form" class="flex flex-col gap-gutter-lg">
+                  <!-- Guest Count -->
+                  <div class="flex flex-col gap-gutter-sm">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">عدد الضيوف</span>
+                    <div class="grid grid-cols-4 gap-gutter-sm">
+                      <button type="button" onclick="selectGuest(this, &#39;2 ضيوف&#39;)" class="guest-btn py-2.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg">2</button>
+                      <button type="button" onclick="selectGuest(this, &#39;4 ضيوف&#39;)" class="guest-btn py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg">4</button>
+                      <button type="button" onclick="selectGuest(this, &#39;6 ضيوف&#39;)" class="guest-btn py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg">6</button>
+                      <button type="button" onclick="selectGuest(this, &#39;8+ ضيوف&#39;)" class="guest-btn py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-lg">8+</button>
+                    </div>
+                  </div>
+
+                  <!-- Time Slot -->
+                  <div class="flex flex-col gap-gutter-sm">
+                    <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">الوقت المفضل</span>
+                    <div class="grid grid-cols-3 gap-gutter-sm">
+                      <button type="button" onclick="selectTime(this, &#39;8:00 م&#39;)" class="time-btn py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-mono text-mono-md">20:00</button>
+                      <button type="button" onclick="selectTime(this, &#39;9:30 م&#39;)" class="time-btn py-2.5 rounded bg-dark-primary text-dark-on-primary font-mono text-mono-md">21:30</button>
+                      <button type="button" onclick="selectTime(this, &#39;11:00 م&#39;)" class="time-btn py-2.5 rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-mono text-mono-md">23:00</button>
+                    </div>
+                  </div>
+
+                  <!-- Guest Name & Phone -->
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                    <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">الاسم</span>
+                      <input id="guest-name" type="text" placeholder="مثال: طارق المنصور" class="w-full px-gutter-md py-3 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface placeholder-dark-outline font-body text-body-md focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+                    </label>
+
+                    <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                      <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">رقم الجوال</span>
+                      <input id="guest-phone" type="tel" inputmode="numeric" dir="ltr" placeholder="050 123 4567" class="w-full px-gutter-md py-3 rounded bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface placeholder-dark-outline font-mono text-mono-md text-right focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+                    </label>
+                  </div>
+
+                  <button type="button" onclick="confirmBooking()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-dark-primary text-dark-on-primary font-label text-label-lg shadow-lg transition-transform duration-state-change hover:-translate-y-0.5">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>
+                    <span data-design-text-token="label-lg">تأكيد الحجز الفوري</span>
+                  </button>
+                </div>
+
+                <!-- Booking Confirmation State -->
+                <div id="booking-confirmation" hidden class="p-gutter-lg rounded-md bg-dark-surface-container-low border border-dark-tertiary flex flex-col gap-gutter-md">
+                  <div class="flex items-center gap-gutter-sm text-dark-tertiary">
+                    <span class="material-symbols-outlined text-headline-md">check_circle</span>
+                    <span class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">تم تأكيد طاولتك بنجاح</span>
+                  </div>
+                  <p id="booking-summary-text" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
+                    بانتظاركم في زين الدين.
+                  </p>
+                  <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant">
+                    <span class="font-mono text-mono-md text-dark-secondary" dir="ltr" data-design-text-token="mono-md">REF: ZN-RES-842</span>
+                    <button type="button" onclick="resetBooking()" class="font-label text-label-lg text-dark-primary hover:underline">تعديل الحجز</button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Architectural Footer -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-mono text-mono-md text-dark-secondary" dir="ltr" data-design-text-token="mono-md">ZINEDDINE</span>
+          <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">· مطعم الوجبات السريعة الراقية</span>
+        </div>
+        <span class="font-mono text-mono-sm text-dark-on-surface-variant" dir="ltr" data-design-text-token="mono-sm">© 2026 ZINEDDINE CRAFT DINING</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // 1. Claude Code-inspired Hero Command Ticker
+    const commands = [
+      'zineddine.craft("Wagyu Smash", { oakSmoke: true })',
+      'zineddine.reserve({ zone: "Open Kitchen", time: "21:30" })',
+      'zineddine.glaze("Saffron Crispy", { truffle: "black" })'
+    ];
+    let cmdIdx = 0;
+    const cmdEl = document.getElementById('hero-command-text');
+    setInterval(() => {
+      cmdIdx = (cmdIdx + 1) % commands.length;
+      if (cmdEl) cmdEl.textContent = commands[cmdIdx];
+    }, 3400);
+
+    // 2. 3D Perspective Mouse-Tracking Tilt
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!prefersReducedMotion) {
+      document.querySelectorAll('.card-3d').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          const rotateX = (-y * 8).toFixed(2);
+          const rotateY = (x * 8).toFixed(2);
+          card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+    }
+
+    // 3. Category Tabs & Command Search Filtering
+    let activeCategory = 'all';
+    const tabs = document.querySelectorAll('.menu-tab');
+    const searchInput = document.getElementById('menu-search');
+    const dishCards = document.querySelectorAll('.dish-card');
+
+    function filterMenu() {
+      const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      dishCards.forEach((card) => {
+        const cat = card.getAttribute('data-category');
+        const name = (card.getAttribute('data-name') || '').toLowerCase();
+        const text = card.textContent.toLowerCase();
+        const matchesCategory = activeCategory === 'all' || cat === activeCategory;
+        const matchesQuery = !query || name.includes(query) || text.includes(query);
+        card.hidden = !(matchesCategory && matchesQuery);
+      });
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activeCategory = tab.getAttribute('data-category');
+        tabs.forEach((t) => {
+          const isSelected = t === tab;
+          t.setAttribute('aria-selected', String(isSelected));
+          t.classList.toggle('bg-dark-primary', isSelected);
+          t.classList.toggle('text-dark-on-primary', isSelected);
+          t.classList.toggle('text-dark-on-surface-variant', !isSelected);
+        });
+        filterMenu();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', filterMenu);
+    }
+
+    // 4. Interactive Order Tray & Truffle Boost
+    let cart = [];
+    let truffleBoost = false;
+
+    function toggleTruffleBoost() {
+      truffleBoost = !truffleBoost;
+      const btn = document.getElementById('truffle-boost-btn');
+      btn.setAttribute('aria-pressed', String(truffleBoost));
+      btn.classList.toggle('bg-dark-primary', truffleBoost);
+      btn.classList.toggle('text-dark-on-primary', truffleBoost);
+      btn.classList.toggle('bg-dark-surface-container', !truffleBoost);
+      btn.classList.toggle('text-dark-on-surface-variant', !truffleBoost);
+      renderCart();
+    }
+
+    function addToCart(code, name, price) {
+      cart.push({ code, name, price });
+      renderCart();
+    }
+
+    function clearCart() {
+      cart = [];
+      renderCart();
+    }
+
+    function renderCart() {
+      const summaryEl = document.getElementById('tray-summary');
+      const listEl = document.getElementById('tray-items-list');
+      const totalEl = document.getElementById('tray-total');
+      const count = cart.length;
+      const baseTotal = cart.reduce((sum, item) => sum + item.price, 0);
+      const finalTotal = count > 0 && truffleBoost ? baseTotal + 18 : baseTotal;
+      summaryEl.textContent = `سلة الطلب الفوري: ${count} أطباق`;
+      listEl.textContent = count > 0
+        ? cart.map((i) => i.name).join(' · ') + (truffleBoost ? ' + كمأة سوداء' : '')
+        : 'اختر أي طبق من القائمة لإضافته وتجهيزه خلال دقائق';
+      totalEl.textContent = `${finalTotal} SAR`;
+    }
+
+    // 5. Interactive Table Reservation
+    let selectedGuests = '2 ضيوف';
+    let selectedTime = '9:30 م';
+
+    function selectGuest(btn, label) {
+      selectedGuests = label;
+      document.querySelectorAll('.guest-btn').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('bg-dark-primary', active);
+        b.classList.toggle('text-dark-on-primary', active);
+        b.classList.toggle('bg-dark-surface-container-high', !active);
+        b.classList.toggle('border', !active);
+        b.classList.toggle('border-dark-outline-variant', !active);
+        b.classList.toggle('text-dark-on-surface', !active);
+      });
+    }
+
+    function selectTime(btn, label) {
+      selectedTime = label;
+      document.querySelectorAll('.time-btn').forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('bg-dark-primary', active);
+        b.classList.toggle('text-dark-on-primary', active);
+        b.classList.toggle('bg-dark-surface-container-high', !active);
+        b.classList.toggle('border', !active);
+        b.classList.toggle('border-dark-outline-variant', !active);
+        b.classList.toggle('text-dark-on-surface', !active);
+      });
+    }
+
+    function confirmBooking() {
+      const nameInput = document.getElementById('guest-name');
+      const guestName = (nameInput && nameInput.value.trim()) ? nameInput.value.trim() : 'ضيفنا الكريم';
+      document.getElementById('booking-summary-text').textContent =
+        `أهلاً ${guestName}، تم حجز طاولة لـ ${selectedGuests} الساعة ${selectedTime} في صالة المطبخ المفتوح.`;
+      document.getElementById('booking-form').hidden = true;
+      document.getElementById('booking-confirmation').hidden = false;
+    }
+
+    function resetBooking() {
+      document.getElementById('booking-form').hidden = false;
+      document.getElementById('booking-confirmation').hidden = true;
+    }
+  </script>
+
+
+</body></html>

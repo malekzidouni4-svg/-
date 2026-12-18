@@ -1,0 +1,6 @@
+{
+  "name": "Zineddine — زين الدين للوجبات السريعة الراقية",
+  "description": "زين الدين — تجربة الوجبات السريعة الراقية: قائمة تفاعلية ثلاثية الأبعاد، سلة طلب فورية، وحجز طاولات أمام المطبخ المفتوح.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
